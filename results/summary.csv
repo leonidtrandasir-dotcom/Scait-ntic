@@ -1,0 +1,5 @@
+model,HitRate@10,NDCG@10,Coverage@10,setting,min
+Collaborative Filtering,0.0803,0.041,0.4021,neighbours=10,0.1909
+SVD,0.0904,0.0447,0.3848,rank=128,0.0364
+Neural (NeuMF),0.0702,0.0349,0.4976,epoch=12,6.5832
+Graph (LightGCN),0.0748,0.0369,0.5661,epoch=50,42.7926
